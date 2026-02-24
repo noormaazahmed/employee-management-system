@@ -7,7 +7,7 @@ public class DBConnection {
 
     private static final String URL = "jdbc:mysql://localhost:3306/ems";
     private static final String USER = "root";
-    private static final String PASSWORD = "root"; // change if your MySQL password is different
+    private static final String PASSWORD = "root@123"; // MySQL password is different changed for security
 
     public static Connection getConnection() {
 
@@ -25,3 +25,4 @@ public class DBConnection {
         return con;
     }
 }
+
